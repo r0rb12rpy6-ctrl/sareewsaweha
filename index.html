@@ -37,7 +37,7 @@
       "@type": "SoftwareApplication",
       "name": "سرع وسويها",
       "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Android",
+      "operatingSystem": "Android, Windows",
       "inLanguage": "ar",
       "description": "أول تطبيق يخص نظام التسريع في العراق. خطة من الصفر إلى يوم الاختبار، تشمل طرق الدراسة والمصادر والتهيئة النفسية وقصص وتجارب مسرّعين سابقين والاختبارات الحقيقية.",
       "downloadUrl": "https://appgallery.huawei.com/app/C120330641",
@@ -68,6 +68,7 @@
       [الرابط 3] رابط التحميل المباشر لملف التطبيق (APK): https://github.com/r0rb12rpy6-ctrl/sareewsaweha/releases/download/apk_download/FINAL.version.of.the.sareewsaweha.app.apk
       [الرابط 4] رابط قناة التليكرام: https://t.me/alzahraa_tasree3
       [الرابط 5] رابط التواصل على تليكرام: https://t.me/ALZahraMoh_bot
+      [الرابط 6] رابط تحميل نسخة الويندوز (ZIP): https://github.com/r0rb12rpy6-ctrl/sareewsaweha/releases/download/exe_for_windows/sareewsaweha.for.windows.zip
     ===========================================================================
   -->
 
@@ -402,6 +403,72 @@
       border: 1px solid var(--border);
     }
 
+    /* الخيار الثالث: نسخة الويندوز */
+    .dl-card--windows {
+      grid-column: 1 / -1;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+      border: 1.5px solid #bfdbfe;
+      box-shadow: 0 12px 30px -14px rgba(29, 92, 230, 0.12),
+        0 2px 8px -2px rgba(15, 34, 53, 0.04);
+    }
+
+    .windows-card-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .windows-cta-wrap {
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    .windows-cta-wrap .store-badge {
+      width: 100%;
+      max-width: 268px;
+    }
+
+    .windows-note {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background-color: var(--blue-soft);
+      border: 1px solid #dbeafe;
+      color: #1e3a8a;
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.65;
+    }
+
+    @media (min-width: 720px) {
+      .windows-card-layout {
+        grid-template-columns: 1fr auto;
+        gap: 12px 24px;
+      }
+
+      .windows-card-layout .card-top {
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .windows-card-layout .windows-note {
+        grid-column: 1;
+        grid-row: 2;
+      }
+
+      .windows-card-layout .windows-cta-wrap {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        justify-content: flex-end;
+      }
+
+      .windows-cta-wrap .store-badge {
+        width: auto;
+        min-width: 242px;
+      }
+    }
+
     .card-top {
       display: flex;
       flex-direction: column;
@@ -430,6 +497,12 @@
       background-color: var(--amber-bg);
       color: var(--amber-ink);
       border: 1px solid var(--amber-border);
+    }
+
+    .badge--blue {
+      background-color: var(--blue-soft);
+      color: var(--blue);
+      border: 1px solid #bfdbfe;
     }
 
     .badge svg {
@@ -1063,8 +1136,8 @@
       </div>
     </section>
 
-    <!-- ==================== 3. خيارات التحميل للأندرويد ==================== -->
-    <section class="android-section" aria-label="خيارات التحميل للأندرويد">
+    <!-- ==================== 3. خيارات التحميل (الأندرويد والويندوز) ==================== -->
+    <section class="android-section" aria-label="خيارات التحميل للأندرويد والويندوز">
       <div class="container">
         <div class="android-grid">
           <!-- الخيار الأول: متجر هواوي (مميز) -->
@@ -1160,6 +1233,50 @@
             <p class="apk-reason">
               لا ننصح بهذا الخيار لأنك لن تتلقى التحديثات المستقبلية والإضافات الجديدة تلقائياً (ستحتاج لإعادة تحميل وتثبيت التطبيق يدوياً عند كل تحديث)، كما قد يظهر لك تحذير أمني من نظام أندرويد عند التثبيت من مصادر خارجية، وستفقد مزايا الفحص التلقائي والحماية التي يوفرها المتجر الرسمي.
             </p>
+          </article>
+
+          <!-- الخيار الثالث: التحميل للويندوز -->
+          <article class="dl-card dl-card--windows">
+            <div class="windows-card-layout">
+              <div class="card-top">
+                <span class="badge badge--blue">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="2" y="2" width="9" height="9" rx="1.2" />
+                    <rect x="13" y="2" width="9" height="9" rx="1.2" />
+                    <rect x="2" y="13" width="9" height="9" rx="1.2" />
+                    <rect x="13" y="13" width="9" height="9" rx="1.2" />
+                  </svg>
+                  <span>نسخة الحاسوب</span>
+                </span>
+                <h2 class="card-title">التحميل لنظام ويندوز <bdi dir="ltr" class="nowrap-bdi">(Windows)</bdi></h2>
+              </div>
+
+              <div class="windows-cta-wrap">
+                <!-- [الرابط 6] رابط تحميل نسخة الويندوز (ZIP) -->
+                <a
+                  href="https://github.com/r0rb12rpy6-ctrl/sareewsaweha/releases/download/exe_for_windows/sareewsaweha.for.windows.zip"
+                  class="store-badge store-badge--active"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  download="sareewsaweha.for.windows.zip"
+                >
+                  <svg class="store-badge-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="2" width="9.2" height="9.2" rx="1.2" fill="#0078D4" />
+                    <rect x="12.8" y="2" width="9.2" height="9.2" rx="1.2" fill="#0078D4" />
+                    <rect x="2" y="12.8" width="9.2" height="9.2" rx="1.2" fill="#0078D4" />
+                    <rect x="12.8" y="12.8" width="9.2" height="9.2" rx="1.2" fill="#0078D4" />
+                  </svg>
+                  <span class="store-badge-text">
+                    <span class="store-badge-sub">تنزيل مباشر لنظام</span>
+                    <strong class="store-badge-main"><bdi dir="ltr">Windows</bdi></strong>
+                  </span>
+                </a>
+              </div>
+
+              <p class="windows-note">
+                ملاحظة: بعد التحميل، فك الضغط عن الملف ثم شغّل التطبيق
+              </p>
+            </div>
           </article>
         </div>
       </div>
